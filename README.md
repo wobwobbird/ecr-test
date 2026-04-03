@@ -54,4 +54,10 @@ This will:
 1. Authenticate Docker with AWS ECR
 2. Build the Docker image for `linux/amd64`
 3. Tag the image
-4. Push the image to your ECR repository
+4. Push the image to your ECR repository   
+
+
+---
+
+
+### ```LordMarshy 2026```
