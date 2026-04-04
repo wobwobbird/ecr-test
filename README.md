@@ -1,4 +1,4 @@
-# ECR Test
+# Docker Server Hosted on AWS Elastic Container Registry
 
 A small Express server in a Docker image, deployed to AWS Elastic Container Registry (ECR).
 
